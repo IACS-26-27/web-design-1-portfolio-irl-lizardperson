@@ -7,17 +7,18 @@
   /* Full screen hero section */
   width: 100%;
   min-height: 100dvh;
-  background: #0033a0;
-  color: white;
+  background-image:url(images/coolredthylacine.gif);
+  background-size:1368px 650px;
+  color: rgb(0, 0, 0);
   font-family: Futura;
   font-weight: bold;
   font-size: 30px;
   text-align: center;
 }
 .hero a {
-  color: white;
-  text-decoration: underline;
-  text-decoration-color: #c6093b;
+  color: rgb(0, 0, 0);
+  text-decoration: underline wavy;
+  text-decoration-color: #000000;
 }
 
 /* A little "activation" to demonstrate JS is working in the template */
