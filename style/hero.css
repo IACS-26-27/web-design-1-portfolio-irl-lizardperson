@@ -7,17 +7,29 @@
   /* Full screen hero section */
   width: 100%;
   min-height: 100dvh;
-  background: #0033a0;
-  color: white;
-  font-family: Futura;
-  font-weight: bold;
-  font-size: 30px;
+  background-image:url(images/coolgreenthylacine.gif);
+  background-size:1368px 635px;
+  background-repeat: no-repeat;
+  color: rgb(0, 0, 0);
+font-family: "Rubik Broken Fax", system-ui;
+  font-weight: 100;
+  font-style: normal;
   text-align: center;
+  text-shadow:
+      -1px -1px 0 #034108,
+      1px -1px 0 #034108,
+      -1px 1px 0 #034108,
+      1px 1px 0 #034108;
 }
 .hero a {
-  color: white;
-  text-decoration: underline;
-  text-decoration-color: #c6093b;
+  color: rgb(0, 0, 0);
+  text-decoration: underline wavy;
+  text-decoration-color: #000000;
+  text-shadow:
+        -1px -1px 0 #034108,
+          1px -1px 0 #034108,
+          -1px 1px 0 #034108,
+          1px 1px 0 #034108;
 }
 
 /* A little "activation" to demonstrate JS is working in the template */

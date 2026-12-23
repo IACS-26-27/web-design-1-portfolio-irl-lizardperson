@@ -1,10 +1,5 @@
 /* There's some sample CSS here which you can use or nuke as you like */
 
-html {
-  /* Make #id links scroll smoothly */
-  scroll-behavior: smooth;
-}
-
 body {
   /* Change to something you like, but please do customize the font! */
   font-family: Roboto, "Helvetica Neue", sans-serif;
